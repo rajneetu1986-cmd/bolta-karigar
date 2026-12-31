@@ -2,6 +2,8 @@
 
 **Handmade in UP. Sold by voice. Checked by QR.**
 
+**Demo video;**https://youtu.be/Owtp1bQJeq4
+
 An artisan speaks about her work in Hindi, Bhojpuri or Awadhi. The app turns only what she said into an English listing, works out a price that pays for her days, and makes a signed QR tag that a buyer can check.
 
 **Live demo:** https://rajneetu1986-cmd.github.io/bolta-karigar/
